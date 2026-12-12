@@ -36,6 +36,7 @@ Our Discord channel (searches by name, email, address, social media accounts, et
 | 21 | `@HGB94836385_bot`                                | Профили, адреса, имена и много другой информации                                             |
 | 22 | [noimosiny.com](https://noimosiny.com/)           | TikTok, Aliexpress, eBay + 30+ сервисов (можно запросить бесплатный поиск)                  |
 | 23 | `@UniversalSearchSmartBot`                        | Город, первая буква улицы, номер дома/квартиры, аккаунты и многое другое                     |
+| 24 | [UserSearch](https://usersearch.com/) | Поиск по номеру телефона с премиальными OSINT-данными разных поставщиков в одной платформе; для полного доступа нужен аккаунт, премиальные данные платные. |
 
 ## Прочее
 
